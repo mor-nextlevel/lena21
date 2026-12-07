@@ -355,6 +355,15 @@ html.light .faqsec .faq details p{font-weight:400}
 .hero__sub .uline{text-decoration:none}
 /* Mor, 09.11: on a computer the whole page 5% smaller ("הכל מאוד ענק"). Phones and tablets stay as they are */
 @media (min-width:1024px){html{zoom:.95}}
+/* 07.12 how it looks inside (same as the review page) */
+.inside h2{text-align:center;max-width:760px;margin-inline:auto}
+.inside__list{display:grid;gap:14px;max-width:980px;margin:clamp(26px,4vw,44px) auto 0}
+@media(min-width:760px){.inside__list{grid-template-columns:1fr 1fr;gap:18px}}
+.inside__item{display:flex;align-items:flex-start;gap:16px;padding:clamp(18px,2.4vw,26px);border-radius:20px;background:var(--card);border:1px solid var(--card-line);box-shadow:var(--sh-1)}
+.inside__ic{flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:linear-gradient(135deg,#ff6b86,#e5103b);box-shadow:0 12px 24px -12px rgba(229,16,59,.7)}
+.inside__ic svg{width:26px;height:26px;fill:none;stroke:#fff;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.inside__item h3{font-family:"Rubik","Google Sans",system-ui,sans-serif;font-weight:700;font-size:clamp(19px,2.2vw,23px);line-height:1.3;color:var(--t-hi)}
+.inside__item p{margin-top:6px;font-size:clamp(16px,1.7vw,18px);line-height:1.6;color:var(--t-mid)}
 </style>
 <!-- Meta Pixel: לנה-פיקסל-נשים -->
 <script>
@@ -451,9 +460,9 @@ fbq('track','PageView');
     <p class="frozen reveal">כתוצאה מזה, נוצרת אצלך תופעה שנקראת <span class="hot">"האגן הסגור"</span>.</p>
     <div class="floor reveal"><p class="floor__lead">וזה אפילו לא רק קשור למיניות.</p><p>לידות, עומס ושנים של ישיבה מחלישים את רצפת האגן, ויכולות להופיע גם בריחות שתן.<br>לכן חיזוק רצפת האגן הוא חיוני לכל אישה, גם פונקציונלי וגם מאוד אירוטי.</p></div>
     <div class="pgroup">
-      <figure class="pshot reveal"><img src="../assets/proofs/proof-06.webp" alt="הודעה מאישה שתרגלה עם לנה" width="798" height="699" loading="lazy"></figure>
-      <figure class="pshot reveal" data-d="1"><img src="../assets/proofs/proof-10.webp" alt="הודעה מאישה שתרגלה עם לנה" width="797" height="209" loading="lazy"></figure>
-      <figure class="pshot reveal" data-d="2"><img src="../assets/proofs/proof-05.webp" alt="הודעה מאישה שתרגלה עם לנה" width="900" height="596" loading="lazy"></figure>
+      <figure class="pshot reveal"><img src="../assets/proofs/proof-16.webp" alt="הודעה מאישה עם כאבי גב שמתרגלת עם לנה" width="779" height="584" loading="lazy"></figure>
+      <figure class="pshot reveal" data-d="1"><img src="../assets/proofs/proof-06.webp" alt="הודעה מאישה שתרגלה עם לנה" width="798" height="699" loading="lazy"></figure>
+      <figure class="pshot reveal" data-d="2"><img src="../assets/proofs/proof-10.webp" alt="הודעה מאישה שתרגלה עם לנה" width="797" height="209" loading="lazy"></figure>
     </div>
   </div>
 </section>
@@ -475,6 +484,7 @@ fbq('track','PageView');
     <div class="pgroup">
       <figure class="pshot reveal"><img src="../assets/proofs/proof-09.webp" alt="הודעה מאישה שתרגלה עם לנה" width="567" height="207" loading="lazy"></figure>
       <figure class="pshot reveal" data-d="1"><img src="../assets/proofs/proof-15.webp" alt="הודעה מאישה שתרגלה עם לנה" width="612" height="314" loading="lazy"></figure>
+      <figure class="pshot reveal" data-d="2"><img src="../assets/proofs/proof-05.webp" alt="הודעה מאישה שתרגלה עם לנה" width="900" height="596" loading="lazy"></figure>
     </div>
   </div>
 </section>
@@ -573,6 +583,7 @@ fbq('track','PageView');
     </div>
     <div class="pgroup">
       <figure class="pshot reveal"><img src="../assets/proofs/proof-13.webp" alt="הודעה מאישה שתרגלה עם לנה" width="682" height="151" loading="lazy"></figure>
+      <figure class="pshot reveal" data-d="1"><img src="../assets/proofs/proof-17.webp" alt="הודעה מאישה שמתרגלת עם לנה" width="860" height="1253" loading="lazy"></figure>
     </div>
   </div>
 </section>
@@ -602,10 +613,10 @@ fbq('track','PageView');
     <div class="method__top">
       <div class="method__copy">
         <h2 class="product__name reveal">״שיטת האגן האורגזמי״</h2>
-        <p class="product__lead reveal" data-d="1">לחזק את רצפת האגן, לעורר את החשק המיני והתחושתיות<br>ולחוות אורגזמות עוצמתיות תוך 21 יום ובהשקעה של<br><span class="mins">5 עד 8 דקות ביום בלבד</span></p>
+        <p class="product__lead reveal" data-d="1">לחזק את רצפת האגן, לעורר את החשק המיני והתחושתיות<br>ולחוות אורגזמות עוצמתיות תוך 21 יום ובהשקעה של<br><span class="mins">5 דקות ביום בלבד</span></p>
       </div>
     </div>
-    <figure class="stage reveal"><img src="../assets/mk-program.webp" alt="שיטת האגן האורגזמי" width="1000" height="561" loading="lazy"></figure>
+    <figure class="stage reveal"><img src="../assets/mk-program-5.webp" alt="שיטת האגן האורגזמי" width="1000" height="561" loading="lazy"></figure>
     <p class="sub reveal">תוכנית דיגיטלית שמשלבת את עולמות הסקסולוגיה הסומטית, הטנטרה ובריאות האגן,<br>בתרגול שמדליק מחדש את השריר האירוטי שלך</p>
   </div>
 </section>
@@ -629,9 +640,22 @@ fbq('track','PageView');
         <div class="stop__txt"><h4>שש אבני היסוד של האגן האורגזמי</h4><p>שחרור אורגזמי, איסוף אורגזמי, תנועה אורגזמית, קצב אורגזמי, נשימה אורגזמית וטנטרה.</p><p>על השש האלה עומד כל תרגול שתעשי איתי.</p></div>
       </div>
       <div class="stop reveal">
-        <div class="stop__shot"><img src="../assets/mk-part-4.webp" alt="" width="1300" height="655" loading="lazy"></div>
-        <div class="stop__txt"><h4>חדר הכושר האירוטי: 21 יום של אגן אורגזמי</h4><p>אימון יומי סופר ג׳וסי של 5 עד 8 דקות, קצר מספיק לנשים עסוקות (כמוני וכמוך).</p><p>יותר חשק, יותר עוררות, יותר אורגזמיות, יותר סיכוך ותחושה, ורצפת אגן חזקה.</p></div>
+        <div class="stop__shot"><img src="../assets/mk-part-4-5.webp" alt="" width="1300" height="655" loading="lazy"></div>
+        <div class="stop__txt"><h4>חדר הכושר האירוטי: 21 יום של אגן אורגזמי</h4><p>אימון יומי סופר ג׳וסי של 5 דקות, קצר מספיק לנשים עסוקות (כמוני וכמוך).</p><p>יותר חשק, יותר עוררות, יותר אורגזמיות, יותר סיכוך ותחושה, ורצפת אגן חזקה.</p></div>
       </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 8b · HOW IT LOOKS INSIDE (07.12, from Lena's 06.12 list on the review page; no practice positions yet) ============ -->
+<section class="sec inside marble-w" id="s-inside">
+  <div class="wrap">
+    <h2 class="reveal">איך זה נראה בפועל?</h2>
+    <div class="inside__list">
+      <div class="inside__item reveal"><span class="inside__ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 8.5c-2 0-3.5 1.6-3.5 3.5S5 15.5 7 15.5c3.5 0 6.5-7 10-7 2 0 3.5 1.6 3.5 3.5S19 15.5 17 15.5c-3.5 0-6.5-7-10-7z"/></svg></span><div><h3>הגישה פתוחה לתמיד</h3><p>גם אחרי 21 הימים התוכנית נשארת שלך, ואפשר לחזור לכל תרגול מתי שבא לך.</p></div></div>
+      <div class="inside__item reveal" data-d="1"><span class="inside__ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M10 8.5v7l5.5-3.5z"/></svg></span><div><h3>תרגול מוקלט של 5 דקות ביום</h3><p>את לוחצת פליי ומתרגלת איתי. תרגול אחד בכל יום, במשך 21 יום.</p></div></div>
+      <div class="inside__item reveal" data-d="2"><span class="inside__ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 11.5 12 5l8 6.5"/><path d="M6 10v9h12v-9"/><path d="M10 19v-5h4v5"/></svg></span><div><h3>בבגדים נוחים, מהסלון שלך</h3><p>בלי ציוד ובלי סטודיו, רק 5 דקות של שקט.</p></div></div>
+      <div class="inside__item reveal" data-d="3"><span class="inside__ic" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="7" y="3" width="10" height="18" rx="2.5"/><path d="M11 17.5h2"/></svg></span><div><h3>מהטלפון, מהמחשב או מהטאבלט</h3><p>מתרגלת מאיפה שנוח לך, בקצב שלך. פספסת יום? ממשיכה מאיפה שעצרת.</p></div></div>
     </div>
   </div>
 </section>
@@ -680,12 +704,13 @@ fbq('track','PageView');
       </div>
     </div>
     <div class="pricecard paycard reveal">
-      <figure class="mock"><img src="../assets/mk-program.webp" alt="" width="1000" height="561" loading="lazy"></figure>
+      <figure class="mock"><img src="../assets/mk-program-5.webp" alt="" width="1000" height="561" loading="lazy"></figure>
       <h3 class="paycard__name">שיטת האגן האורגזמי</h3>
       <ul class="paycard__list">
-        <li>חדר הכושר האירוטי: 21 יום של אגן אורגזמי, <span class="nb">5 עד 8 דקות ביום</span></li>
+        <li>חדר הכושר האירוטי: 21 יום של אגן אורגזמי, <span class="nb">5 דקות ביום</span></li>
         <li>השריר שאף אחד לא סיפר לך עליו</li>
         <li>שש אבני היסוד של האגן האורגזמי</li>
+        <li>גישה לתוכנית לתמיד</li>
         <li><span class="bn">בונוס 1</span> סרטון תרגול זוגי מעשי</li>
         <li><span class="bn">בונוס 2</span> קובץ אודיו סומטי לעונג באגן</li>
         <li><span class="bn">בונוס 3</span> שני תרגולי עומק של 20 דקות</li>
@@ -762,7 +787,7 @@ fbq('track','PageView');
       <div class="letter__paper reveal">
         <h2>מכתב קטן ממני אלייך ולאגן שלך</h2>
         <p class="letter__hi">היי יקרה,</p>
-        <div class="letter__body"><p>כתבתי את המילים האלה בדיוק בשבילך.</p><p>בשביל אותם רגעים שאת מרגישה קצת מנותקת מהגוף שלך,</p><p>עייפה, פחות רטובה, או שהחשק פשוט מרגיש אחרת לגמרי.</p><p>אולי ילדת ואת רוצה להחזיר את החיבור והתחושתיות למיטה,</p><p>ואולי אחרי הלידות רצפת האגן שלך חלשה יותר, יש בריחות שתן, ואת רוצה לחזק אותה.</p><p>ואולי גיל המעבר הביא איתו שינויים שאיש לא הכין אותך אליהם.</p><p>יכול להיות שניסית פיזיותרפיה של רצפת האגן, אבל המיניות והאורגזמה נשארו בחוץ.</p><p>ואני יודעת היטב שאין לך שעות פנויות בתוך החיים העמוסים שלך.</p><p>בדיוק בשביל זה יצרתי משהו מדויק של 5 עד 8 דקות ביום,</p><p>שמחזיר דם וחמצן, ביטחון ועונג אמיתי ישר לאגן.</p><p>כי השינוי שאת מחפשת מתחיל תמיד בגוף ולא בראש.</p></div>
+        <div class="letter__body"><p>כתבתי את המילים האלה בדיוק בשבילך.</p><p>בשביל אותם רגעים שאת מרגישה קצת מנותקת מהגוף שלך,</p><p>עייפה, פחות רטובה, או שהחשק פשוט מרגיש אחרת לגמרי.</p><p>אולי ילדת ואת רוצה להחזיר את החיבור והתחושתיות למיטה,</p><p>ואולי אחרי הלידות רצפת האגן שלך חלשה יותר, יש בריחות שתן, ואת רוצה לחזק אותה.</p><p>ואולי גיל המעבר הביא איתו שינויים שאיש לא הכין אותך אליהם.</p><p>יכול להיות שניסית פיזיותרפיה של רצפת האגן, אבל המיניות והאורגזמה נשארו בחוץ.</p><p>ואני יודעת היטב שאין לך שעות פנויות בתוך החיים העמוסים שלך.</p><p>בדיוק בשביל זה יצרתי משהו מדויק של 5 דקות ביום,</p><p>שמחזיר דם וחמצן, ביטחון ועונג אמיתי ישר לאגן.</p><p>כי השינוי שאת מחפשת מתחיל תמיד בגוף ולא בראש.</p></div>
       </div>
       <figure class="letter__pic soft reveal"><img src="../assets/deep-white.webp" alt="לנה ליילה עם יד על הלב" width="562" height="1000" loading="lazy"></figure>
     </div>
@@ -779,7 +804,8 @@ fbq('track','PageView');
     <img class="faq__ava reveal" src="../assets/lena-avatar.webp" alt="" width="360" height="360" loading="lazy">
     <h2 class="faq__head reveal">שאלות ותשובות</h2>
     <div class="faq reveal">
-      <details open><summary>אין לי זמן. זה באמת רק כמה דקות ביום?</summary><p>כן, יקרה. אימון יומי של 5 עד 8 דקות, במשך 21 יום.</p><p>בניתי אותו בשביל נשים עסוקות, כמוני וכמוך.</p><p>וארבעת הבונוסים מחכים לך לימים שבהם בא לך יותר.</p></details>
+      <details open><summary>אין לי זמן. זה באמת רק כמה דקות ביום?</summary><p>כן, יקרה. אימון יומי של 5 דקות, במשך 21 יום.</p><p>בניתי אותו בשביל נשים עסוקות, כמוני וכמוך.</p><p>וארבעת הבונוסים מחכים לך לימים שבהם בא לך יותר.</p></details>
+      <details><summary>מה קורה אחרי 21 הימים? התוכנית נעלמת?</summary><p>ממש לא. הגישה לתוכנית פתוחה לך לתמיד.</p><p>אפשר לחזור לכל תרגול, שוב ושוב, מתי שבא לך.</p></details>
       <details><summary>אני צריכה ניסיון בפילאטיס, ביוגה או בתרגילי רצפת אגן?</summary><p>לא. התוכנית מתחילה מההתחלה: למה לתרגל בכלל, ואיך לתרגל.</p><p>ומשם, צעד אחרי צעד, לשריר האירוטי ולשש אבני היסוד.</p></details>
       <details><summary>שני שיעורי העומק הם בזום בלייב?</summary><p>לא. אלה שיעורי זום מוקלטים, שעה מלאה כל אחד.</p><p>אז את צוללת איתי לעומק מתי שבא לך.</p></details>
       <details><summary>מה ההבדל בין זה לבין פיזיותרפיה של רצפת האגן?</summary><p>כאן המיניות והאורגזמה לא נשארות בחוץ. הן בדיוק העניין.</p><p>השיטה משלבת את עולמות הסקסולוגיה הסומטית, הטנטרה ובריאות האגן, בתרגול שמדליק מחדש את השריר האירוטי שלך.</p><p>והיא לא מחליפה טיפול או ייעוץ רפואי.</p></details>
@@ -794,12 +820,13 @@ fbq('track','PageView');
 <section class="sec sec--plum paysec" id="s-pay">
   <div class="wrap">
     <div class="pricecard paycard reveal">
-      <figure class="mock"><img src="../assets/mk-program.webp" alt="" width="1000" height="561" loading="lazy"></figure>
+      <figure class="mock"><img src="../assets/mk-program-5.webp" alt="" width="1000" height="561" loading="lazy"></figure>
       <h3 class="paycard__name">שיטת האגן האורגזמי</h3>
       <ul class="paycard__list">
-        <li>חדר הכושר האירוטי: 21 יום של אגן אורגזמי, <span class="nb">5 עד 8 דקות ביום</span></li>
+        <li>חדר הכושר האירוטי: 21 יום של אגן אורגזמי, <span class="nb">5 דקות ביום</span></li>
         <li>השריר שאף אחד לא סיפר לך עליו</li>
         <li>שש אבני היסוד של האגן האורגזמי</li>
+        <li>גישה לתוכנית לתמיד</li>
         <li><span class="bn">בונוס 1</span> סרטון תרגול זוגי מעשי</li>
         <li><span class="bn">בונוס 2</span> קובץ אודיו סומטי לעונג באגן</li>
         <li><span class="bn">בונוס 3</span> שני תרגולי עומק של 20 דקות</li>
